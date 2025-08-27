@@ -1,0 +1,4 @@
+re:(\"ClientSecret\"\s*:\s*\")([^\"]+)(\")
+$1__REDACTED__$3
+re:(\"ConnectionString\"\s*:\s*\")([^\"]+)(\")
+$1__REDACTED__$3
